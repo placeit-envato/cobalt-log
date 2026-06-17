@@ -1,8 +1,9 @@
 {
   "name": "cobalt-log",
   "version": "1.1.0",
-  "homepage": "https://github.com/rbdr/cobalt",
+  "homepage": "https://github.com/placeit-envato/cobalt-log",
   "authors": [
+    "MX Engineering <mx-engineering@envato.com>",
     "Ben Beltran <ben@nsovocal.com>"
   ],
   "description": "Logger + multiplexer for JSON based logs",

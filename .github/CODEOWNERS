@@ -1,0 +1,11 @@
+# This repository is owned and maintained internally by Envato (placeit-envato).
+# It is a renamed internal copy of the "cobalt" logging project. Its original
+# upstream sources are no longer available on their authors' public accounts
+# (the JS origin rbdr/cobalt is gone; ktlacaelel/cobalt is the unrelated Ruby
+# gem that inspired it). The project has been formally absorbed: this repo is
+# the authoritative source of truth, it is not a GitHub fork, and no build,
+# deploy, or CI process syncs from any upstream.
+#
+# All changes require review from the owning team.
+
+* @placeit-envato/mx-engineering

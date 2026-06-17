@@ -1,5 +1,19 @@
 # Cobalt #
 
+## Ownership and provenance
+
+This repository is owned and maintained internally by Envato under the
+`placeit-envato` organization (contact: mx-engineering@envato.com).
+
+It is a renamed internal copy of the "cobalt" logging project. Its original
+upstream sources are no longer available on their authors' public accounts
+(the JavaScript origin `rbdr/cobalt` no longer exists; `ktlacaelel/cobalt` is
+the separate Ruby gem that inspired it). The project has been formally
+absorbed: this repo is the authoritative source of truth, it is not a GitHub
+fork, and no build, deploy, or CI process syncs from any upstream. Historical
+authors are preserved in `package.json`/`bower.json` for attribution. See the
+`.github/CODEOWNERS` file for the owning team.
+
 Cobalt is a simple logger multiplexer that works with a JSON based format.
 You can instantiate it with a set of loggers or add them later
 (see API reference below). When logging anything, Cobalt will attempt to
