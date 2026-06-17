@@ -5,7 +5,7 @@
 	* lib/loggers/file.js: Makes the log work in append mode instead of
 	overwrite mode.
 
-2015-01-09 Sergio de la Garza <sergio@delagarza.io>
+2015-01-09 MX Engineering <mx-engineering@envato.com>
 
 	Version 1.1.2
 
