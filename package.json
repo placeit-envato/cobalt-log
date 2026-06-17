@@ -2,21 +2,14 @@
   "name": "cobalt-log",
   "description": "Logger + multiplexer for JSON based logs, based on Cobalt ruby gem by ktlacaelel (http://rubygems.org/gems/cobalt)",
   "author": {
-    "name": "Ben Beltran",
-    "email": "ben@nsovocal.com",
-    "url": "http://nsovocal.com"
+    "name": "MX Engineering",
+    "email": "mx-engineering@envato.com",
+    "url": "https://github.com/placeit-envato"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/freshout-dev/cobalt-log.git"
+    "url": "https://github.com/placeit-envato/cobalt-log.git"
   },
-  "contributors": [
-    {
-      "name": "Kazuyoshi Tlacaelel",
-      "email": "kazu.dev@gmail.com",
-      "url": "http://github.com/ktlacaelel"
-    }
-  ],
   "version": "1.1.5",
   "dependencies": {
     "colors": "1.4.0",
