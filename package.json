@@ -10,18 +10,6 @@
     "type": "git",
     "url": "https://github.com/placeit-envato/cobalt-log.git"
   },
-  "contributors": [
-    {
-      "name": "Ben Beltran",
-      "email": "ben@nsovocal.com",
-      "url": "http://nsovocal.com"
-    },
-    {
-      "name": "Kazuyoshi Tlacaelel",
-      "email": "kazu.dev@gmail.com",
-      "url": "http://github.com/ktlacaelel"
-    }
-  ],
   "version": "1.1.5",
   "dependencies": {
     "colors": "1.4.0",

@@ -3,8 +3,7 @@
   "version": "1.1.0",
   "homepage": "https://github.com/placeit-envato/cobalt-log",
   "authors": [
-    "MX Engineering <mx-engineering@envato.com>",
-    "Ben Beltran <ben@nsovocal.com>"
+    "MX Engineering <mx-engineering@envato.com>"
   ],
   "description": "Logger + multiplexer for JSON based logs",
   "main": "lib/cobalt.js",
